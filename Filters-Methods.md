@@ -26,7 +26,7 @@ This level has a range `-255` to `255`. The bigger the clearer. The smaller the 
 #### Example
 
 ```php
-BuildImage::
+EditImage::
     from('images/turtle.jpg', 'img1')
     ->brightness(-100)
     ->save(); 
@@ -47,7 +47,7 @@ Use this function to transform image in grayscale.
 #### Example
 
 ```php
-BuildImage::
+EditImage::
     from('images/turtle.jpg')
     ->grayscale()
     ->save(); 
@@ -67,7 +67,7 @@ negate(mixed $alias = false)
 Use this function to invert the colors of the image.
 
 ```php
-BuildImage::
+EditImage::
     from('images/turtle.jpg')
     ->negate()
     ->save(); 
