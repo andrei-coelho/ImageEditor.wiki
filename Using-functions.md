@@ -111,7 +111,9 @@ In this example the **path** function will save the image to `other_path/`, file
 ------------------------------------------------------
 ## **resize()**
 
-`->resize(string $size, mixed $alias = false)`
+```php
+->resize(string $size, mixed $alias = false)
+```
 
 #### Description
 
