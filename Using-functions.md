@@ -1,9 +1,9 @@
 # Using Functions
 
-Before using the functions it is necessary to build the image using the class `BuildImage` and the `from()` method.
+Before using the functions it is necessary to build the image using the class `EditImage` and the `from()` method.
 
 ```php
-BuildImage::from('my_image.jpg')
+EditImage::from('my_image.jpg')
 ```
 This method will generate a copy of the model image to be manipulated by other functions.
 
@@ -12,7 +12,7 @@ This method will generate a copy of the model image to be manipulated by other f
 You can set an alias for the image like that
 
 ```php
-BuildImage::from('my_image.jpg', 'my_alias')
+EditImage::from('my_image.jpg', 'my_alias')
 ```
 The alias is used to not repeat names in copies and to get a specific image for manipulation.
 
