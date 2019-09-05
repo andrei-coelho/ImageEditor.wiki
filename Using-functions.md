@@ -1,6 +1,6 @@
 # Using Functions
 
-Before using the functions it is necessary to build the image using the `from()` method.
+Before using the functions it is necessary to build the image using the class `BuildImage` and the `from()` method.
 
 ```php
 BuildImage::from('my_image.jpg')
@@ -18,7 +18,7 @@ The alias is used to not repeat names in copies and to get a specific image for 
 
 When you do not define alias, it will be defined with an array index ... like `[0,1,2, ...]`
 
-You can see more about alias in [copy()](#copy) function
+You can see more about alias in [copy()](Actions-Methods#copy) function of the actions methods page
 
 **_about functions_**
 
