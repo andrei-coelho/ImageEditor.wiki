@@ -32,7 +32,7 @@ This function will generate new copies based on the model image. This function a
 By using integers, you are defining how many copies the function should generate. Like this:
 
 ```php
-BuildImage::from('images/zacarias.jpg')->copy(3)->save()
+EditImage::from('images/zacarias.jpg')->copy(3)->save()
 ```
 In this example the script is generating four images. The first was generated with `from()` and the others with `copy()`
 
@@ -63,7 +63,7 @@ If you are using an image from a URL, this function is required.
 
 #### Example
 ```php
-BuildImage::from('images/zacarias.jpg')->path('other_path/zac.png')->save()
+EditImage::from('images/zacarias.jpg')->path('other_path/zac.png')->save()
 ```
 In this example the **path** function will save the image to `other_path/`, file name will be `zac` and its extension will be `.png`
 
@@ -102,7 +102,7 @@ This image have a `400x543px`.
 Using this code:
 
 ```php
-BuildImage::
+EditImage::
     from('rabbit.png') 
     ->resize('200x*')  // string commands 
     ->save();
@@ -163,7 +163,7 @@ You can also combine string with numbers. Example:
 This code acts on the image as follows:
 
 ```php
-BuildImage::
+EditImage::
     from('images/turtle.jpg', 'cropped')
     ->crop('center top 246x139')       
     ->save();        
@@ -190,7 +190,7 @@ The commands can be 'horizontal', 'vertical' or 'both'.
 #### Example
 
 ```php
-BuildImage::
+EditImage::
     from('images/turtle.jpg')
     ->flip('both')       
     ->save();                 
@@ -213,7 +213,7 @@ This function will help make the code more cohesive and work with more than one 
 Imagine you have 5 copies, and they all need to be saved in different directories. Could you do this:
 
 ```php
-BuildImage::
+EditImage::
     from('images/turtle.jpg', 'img1')
     ->copy(['img2', 'img3', 'img4', 'img5'])
     ->path('path1/turtle_copy.jpg'. 'img1') // path diferent
@@ -228,7 +228,7 @@ BuildImage::
 Or this:
 
 ```php
-BuildImage::
+EditImage::
     from('images/turtle.jpg', 'img1')
     ->copy(['img2', 'img3', 'img4', 'img5'])
     ->use('path', [
