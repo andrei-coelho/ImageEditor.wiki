@@ -14,7 +14,7 @@
 ## **brightness()**
 
 ```php
-brightness(int $level, $alias = false)
+brightness(int $level, mixed $alias = false)
 ```
 
 #### Description
@@ -37,7 +37,7 @@ BuildImage::
 
 ## **grayscale()**
 ```php
-grayscale($alias = false)
+grayscale(mixed $alias = false)
 ```
 
 #### Description
@@ -59,7 +59,7 @@ BuildImage::
 
 ## **negate()**
 ```php
-negate($alias = false)
+negate(mixed $alias = false)
 ```
 
 #### Description
