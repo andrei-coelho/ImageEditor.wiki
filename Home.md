@@ -2,4 +2,13 @@
 [![Status](https://img.shields.io/badge/status-active-success.svg)]() 
 [![License](https://img.shields.io/badge/license-MIT-blue.svg)](/LICENSE)
 
+
 * [Using functions](Using-functions)
+> See how you use functions
+
+* [Actions methods](Actions-Methods)
+> These are the methods like crop, resize, flip, etc...
+
+* [Filters methods](Actions-Methods)
+> These are the methods for changing image colors.
+
