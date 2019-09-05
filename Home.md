@@ -2,7 +2,7 @@
 [![Status](https://img.shields.io/badge/status-active-success.svg)]() 
 [![License](https://img.shields.io/badge/license-MIT-blue.svg)](/LICENSE)
 
-ImageBuilder is a php library for easily creating / editing images. It uses the GD library for file generation.
+ImageEditor is a php library for easily creating / editing images. It uses the GD library for file generation.
 
 # Dependencies
 
@@ -14,17 +14,17 @@ ImageBuilder is a php library for easily creating / editing images. It uses the 
 Using the library is very simple. Just include the autoload and you're done!
 
 ```php
-require "ImageBuilder/autoload.php";
+require "ImageEditor/autoload.php";
 
-use ImageBuilder\BuildImage as BuildImage;
+use ImageEditor\EditImage as EditImage;
 ```
-To edit and create images you need to use the BuildImage class starting with the static method from and passing the image that will be used as a model.
+To edit and create images you need to use the `EditImage` class starting with the static method `from` and passing the image that will be used as a model.
 ```php
-BuildImage::from('images/zacarias.jpg') 
+EditImage::from('images/zacarias.jpg') 
 ```
 then use the functions that will be applied to the image and save it
 ```php
-BuildImage::from('images/zacarias.jpg')
+EditImage::from('images/zacarias.jpg')
 ->negate() // function
 ->save(); // save
 ```
