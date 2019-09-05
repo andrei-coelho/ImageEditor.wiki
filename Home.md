@@ -4,7 +4,7 @@
 
 
 * [Using functions](Using-functions)
-> See how you use functions
+> See how you can use functions
 
 * [Actions methods](Actions-Methods)
 > These are the methods like crop, resize, flip, etc...
