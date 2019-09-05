@@ -9,6 +9,6 @@
 * [Actions methods](Actions-Methods)
 > These are the methods like crop, resize, flip, etc...
 
-* [Filters methods](Actions-Methods)
+* [Filters methods](Filters-Methods)
 > These are the methods for changing image colors.
 
