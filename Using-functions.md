@@ -1,4 +1,4 @@
-# Functions
+# Using Functions
 
 Before using the functions it is necessary to build the image using the `from()` method.
 
@@ -34,3 +34,9 @@ If you need to use the copy function, use it before any other. But feel free to 
 
 
 ----------------------------------------------
+
+* [Actions methods](../Actions-Methods)
+> These are the methods like crop, resize, flip, etc...
+
+* [Filters methods](../Filters-Methods)
+> These are the methods for changing image colors.
