@@ -21,7 +21,9 @@
 ------------------------------------------------------
 ## **copy()**
 
-`->copy(mixed $value)`
+```php
+copy(mixed $value)
+```
 
 #### Description
 
